@@ -18,7 +18,7 @@
     "qrcode-generator": "^2.0.4",
     "sass": "^1.107.0",
     "sortablejs": "^1.15.7",
-    "trix": "^2.1.19"
+    "trix": "^2.1.21"
   },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds",
